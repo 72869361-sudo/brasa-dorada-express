@@ -1,0 +1,25 @@
+{
+  "name": "brasa-dorada-express",
+  "version": "1.0.0",
+  "description": "Sitio web de Brasa Dorada Express (proyecto académico)",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "servidor": "node scripts/servidor.js",
+    "css": "tailwindcss -i css/src/tailwind.css -o css/tailwind.css --minify",
+    "css:ver": "tailwindcss -i css/src/tailwind.css -o css/tailwind.css --watch",
+    "imagenes": "node scripts/optimizar.js",
+    "test": "node --test tests/logica.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}

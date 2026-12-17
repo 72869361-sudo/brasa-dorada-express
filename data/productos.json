@@ -1,0 +1,17 @@
+{
+  "categorias": ["Pollos a la brasa", "Parrillas y criollos", "Combos familiares", "Bebidas y extras"],
+  "productos": [
+    {"id":"cuarto-pollo","nombre":"1/4 de pollo","categoria":"Pollos a la brasa","precio":18,"descripcion":"Un cuarto de pollo a la brasa con papas fritas y ensalada fresca. La porción personal clásica.","imagen":"plato-cuarto-pollo","alt":"Plato con un cuarto de pollo a la brasa, papas fritas y ensalada"},
+    {"id":"medio-pollo","nombre":"1/2 pollo","categoria":"Pollos a la brasa","precio":34,"descripcion":"Medio pollo dorado a la brasa con papas y ensalada, ideal para compartir entre dos.","imagen":"plato-medio-pollo","alt":"Medio pollo a la brasa con papas fritas y ensalada en una fuente"},
+    {"id":"pollo-entero","nombre":"Pollo entero","categoria":"Pollos a la brasa","precio":64,"descripcion":"Pollo entero a la brasa con papas y ensalada para poner al centro de la mesa.","imagen":"plato-pollo-entero","alt":"Pollo entero a la brasa rodeado de papas fritas, con ensalada al lado"},
+    {"id":"anticuchos","nombre":"Anticuchos (2 palitos)","categoria":"Parrillas y criollos","precio":20,"descripcion":"Dos palitos de anticuchos de corazón a la parrilla, con papa dorada y choclo.","imagen":"plato-anticuchos","alt":"Dos palitos de anticuchos con papa dorada y choclo"},
+    {"id":"salchipapa","nombre":"Salchipapa clásica","categoria":"Parrillas y criollos","precio":14,"descripcion":"Papas fritas con salchicha en rodajas y cremas de la casa aparte.","imagen":"plato-salchipapa","alt":"Salchipapa con rodajas de salchicha sobre papas fritas"},
+    {"id":"lomo-saltado","nombre":"Lomo saltado","categoria":"Parrillas y criollos","precio":24,"descripcion":"Trozos de res salteados con cebolla y tomate, servidos con papas fritas y arroz.","imagen":"plato-lomo-saltado","alt":"Lomo saltado con cebolla, tomate, papas fritas y arroz blanco"},
+    {"id":"combo-familiar","nombre":"Combo familiar","categoria":"Combos familiares","precio":74,"descripcion":"Pollo entero, papas, ensalada y gaseosa de 1,5 L. Pensado para el almuerzo en familia.","imagen":"plato-combo-familiar","alt":"Combo con pollo entero, papas fritas, ensalada y una botella de gaseosa sin marca"},
+    {"id":"combo-pareja","nombre":"Combo pareja","categoria":"Combos familiares","precio":48,"descripcion":"Combo para dos personas con pollo a la brasa, papas y ensalada.","imagen":"plato-combo-pareja","alt":"Combo para dos con pollo a la brasa, papas, ensalada y dos vasos"},
+    {"id":"combo-estudiante","nombre":"Combo estudiante","categoria":"Combos familiares","precio":15,"descripcion":"Opción económica y rápida para el almuerzo: porción personal de pollo con papas.","imagen":"plato-combo-estudiante","alt":"Porción personal de pollo a la brasa con papas en un envase para llevar"},
+    {"id":"chicha","nombre":"Chicha morada (jarra 1 L)","categoria":"Bebidas y extras","precio":12,"descripcion":"Jarra de un litro de chicha morada, servida bien fría.","imagen":"plato-chicha-morada","alt":"Jarra de chicha morada con hielo junto a un vaso"},
+    {"id":"gaseosa","nombre":"Gaseosa 1,5 L","categoria":"Bebidas y extras","precio":9,"descripcion":"Botella de gaseosa de litro y medio para acompañar tu pedido.","imagen":"plato-gaseosa","alt":"Botella de gaseosa sin marca junto a dos vasos con hielo"},
+    {"id":"papas-extra","nombre":"Porción extra de papas","categoria":"Bebidas y extras","precio":8,"descripcion":"Más papas fritas para que nadie se quede con ganas.","imagen":"plato-papas-extra","alt":"Porción de papas fritas en una canastilla"}
+  ]
+}

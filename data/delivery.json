@@ -1,0 +1,11 @@
+{
+  "whatsapp": "51945243627",
+  "distritos": [
+    {"nombre": "Comas", "costo": 4},
+    {"nombre": "Los Olivos", "costo": 4},
+    {"nombre": "Independencia", "costo": 6},
+    {"nombre": "San Martín de Porres", "costo": 7},
+    {"nombre": "Carabayllo", "costo": 7},
+    {"nombre": "Puente Piedra", "costo": 8}
+  ]
+}

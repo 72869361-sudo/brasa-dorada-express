@@ -1,0 +1,23 @@
+/* Entrada de Tailwind. Se compila con: npm run css */
+@import "tailwindcss";
+@source "../../*.html";
+@source "../../js/*.js";
+
+@theme inline {
+  --color-brasa: var(--rojo-brasa);
+  --color-carbon: var(--marron-carbon);
+  --color-maiz: var(--amarillo-maiz);
+  --color-hueso: var(--hueso);
+  --color-tinta: var(--negro-calido);
+}
+
+/* Navegación, botones y tarjetas migrados a Tailwind (R08) */
+@layer components {
+  .nav-link { @apply block rounded px-3 py-2 font-semibold text-tinta hover:bg-brasa hover:text-white; }
+  .nav-link[aria-current="page"] { @apply bg-brasa text-white; }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center rounded-full border-2 px-5 py-2 font-semibold transition; }
+  .btn-primario { @apply border-brasa bg-brasa text-white hover:border-carbon hover:bg-carbon; }
+  .btn-secundario { @apply border-carbon bg-white text-carbon hover:bg-carbon hover:text-white; }
+  .btn-filtro { @apply border-carbon bg-white text-carbon aria-pressed:bg-carbon aria-pressed:text-white; }
+  .card { @apply overflow-hidden rounded-2xl bg-white shadow-md; }
+}

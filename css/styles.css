@@ -1,0 +1,110 @@
+/* ==== Brasa Dorada Express: hoja de estilos propia ==== */
+
+/* 1. Variables de marca (R04) */
+:root {
+  --rojo-brasa: #B3261E;
+  --marron-carbon: #3B2A20;
+  --amarillo-maiz: #F2B705; /* solo decorativo, nunca para texto */
+  --hueso: #FFF8EC;
+  --negro-calido: #231A15;
+  --fuente-titulos: "Oswald", "Arial Narrow", sans-serif;
+  --fuente-texto: "Open Sans", Arial, sans-serif;
+  --ancho: 72rem;
+}
+
+/* 2. Base (mobile-first, desde 320 px) */
+html { scroll-behavior: smooth; }
+body { font-family: var(--fuente-texto); background: var(--hueso); color: var(--negro-calido); line-height: 1.6; }
+h1, h2, h3 { font-family: var(--fuente-titulos); line-height: 1.2; }
+h1 { font-size: 2rem; margin-bottom: 1rem; }
+h2 { font-size: 1.5rem; margin-bottom: .75rem; }
+h3 { font-size: 1.2rem; }
+h2::after { content: ""; display: block; width: 3rem; height: .3rem; background: var(--amarillo-maiz); margin-top: .25rem; }
+h3.card-titulo { margin: 0; }
+img { max-width: 100%; }
+:focus-visible { outline: 3px solid var(--negro-calido); outline-offset: 2px; box-shadow: 0 0 0 6px var(--amarillo-maiz); }
+.contenedor { width: min(100% - 2rem, var(--ancho)); margin-inline: auto; }
+.seccion { padding-block: 2rem; }
+.saltar { position: absolute; left: -999rem; }
+.saltar:focus { left: 1rem; top: 1rem; z-index: 50; background: #fff; padding: .5rem 1rem; }
+
+/* 3. Navegación y pie con Flexbox (R05) */
+.barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; padding-block: .75rem; }
+.marca { font-family: var(--fuente-titulos); font-size: 1.35rem; color: var(--rojo-brasa); font-weight: 700; }
+#menu { display: none; flex-direction: column; width: 100%; }
+#menu.abierto { display: flex; }
+.pie { background: var(--marron-carbon); color: #fff; padding-block: 2rem; margin-top: 2rem; }
+.pie a { text-decoration: underline; }
+.pie-columnas { display: flex; flex-direction: column; gap: 1.5rem; }
+
+/* 4. Tarjetas con Flexbox */
+.card { display: flex; flex-direction: column; }
+.card-cuerpo { display: flex; flex-direction: column; gap: .5rem; flex: 1; padding: 1rem; }
+.card-fila { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-top: auto; }
+.precio { font-family: var(--fuente-titulos); font-size: 1.4rem; color: var(--rojo-brasa); }
+.etiqueta { font-size: .8rem; font-weight: 700; text-transform: uppercase; color: var(--marron-carbon); }
+
+/* 5. Rejillas con CSS Grid (R06) */
+.rejilla { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+.mosaico { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 14rem; gap: .75rem; }
+.mosaico a { display: block; min-height: 0; }
+
+/* 6. Imágenes responsivas (R07) */
+.marco { position: relative; overflow: hidden; background: #EADFCB; }
+.marco picture, .marco img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.marco-plato { aspect-ratio: 4 / 3; }
+.marco-hero { aspect-ratio: 4 / 3; border-radius: 1rem; }
+.mosaico .marco { height: 100%; border-radius: .75rem; }
+.falta-imagen img { opacity: 0; }
+.falta-imagen::after { content: attr(data-archivo); position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: .5rem; border: 2px dashed var(--marron-carbon); color: var(--negro-calido); font-size: .85rem; overflow-wrap: anywhere; }
+
+/* 7. Pedido, formulario, acordeón, carrusel y visor */
+.panel { background: #fff; border: 2px solid var(--marron-carbon); border-radius: 1rem; padding: 1rem; }
+.linea { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding-block: .5rem; border-bottom: 1px solid #EADFCB; }
+.linea label { flex: 1 1 100%; font-weight: 600; }
+.importe { margin-left: auto; }
+.campo { display: block; width: 100%; border: 1px solid #7A675B; border-radius: .5rem; padding: .55rem .7rem; background: #fff; }
+.campo.cantidad { width: 4.5rem; }
+.campo[aria-invalid="true"] { border: 2px solid var(--rojo-brasa); }
+.error { color: var(--rojo-brasa); font-size: .9rem; font-weight: 600; min-height: 1.4rem; }
+.btn-quitar { text-decoration: underline; color: var(--rojo-brasa); cursor: pointer; }
+pre.mensaje { white-space: pre-wrap; background: var(--hueso); border-radius: .5rem; padding: .75rem; font-size: .85rem; }
+.acordeon h2 { margin: 0; font-size: 1.15rem; }
+.acordeon h2::after { content: none; }
+.acordeon button { display: flex; justify-content: space-between; gap: 1rem; width: 100%; text-align: left; padding: 1rem; background: #fff; border-bottom: 3px solid var(--amarillo-maiz); cursor: pointer; }
+.acordeon button::after { content: "+"; }
+.acordeon button[aria-expanded="true"]::after { content: "−"; }
+.acordeon .respuesta { padding: 1rem; background: #fff; }
+.controles { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1rem; }
+.controles[hidden], [hidden] { display: none !important; }
+#visor { width: min(95vw, 56rem); margin: auto; border: 0; border-radius: 1rem; padding: 1rem; background: var(--hueso); }
+#visor::backdrop { background: rgb(0 0 0 / .8); }
+.visor-marco { aspect-ratio: 4 / 3; max-height: 65vh; width: 100%; }
+.visor-marco img { object-fit: contain; }
+
+/* 8. Puntos de quiebre: tableta 768 px y escritorio 1024 px */
+@media (min-width: 48rem) {
+  h1 { font-size: 2.6rem; }
+  .rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mosaico { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mosaico a:nth-child(1), .mosaico a:nth-child(6) { grid-column: span 2; }
+  .pie-columnas { flex-direction: row; justify-content: space-between; }
+  .marco-hero { aspect-ratio: 16 / 9; }
+}
+@media (min-width: 64rem) {
+  #boton-menu { display: none; }
+  #menu, #menu.abierto { display: flex; flex-direction: row; width: auto; }
+  .rejilla { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mosaico { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .mosaico a:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+  .mosaico a:nth-child(6) { grid-column: span 2; }
+  .con-pedido { display: grid; grid-template-columns: minmax(0, 1fr) 22rem; gap: 1.5rem; align-items: start; }
+  .con-pedido .rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* 9. Reserva de espacio mientras llega el JSON (evita saltos de diseño) */
+#rejilla:empty { min-height: 100vh; }
+#filtros:empty { min-height: 10rem; }
+#conteo:empty { min-height: 1.6rem; }
+@media (min-width: 48rem) { #filtros:empty { min-height: 6rem; } }

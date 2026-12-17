@@ -1,0 +1,4 @@
+{
+  "version": "2.0.0",
+  "tasks": [{ "label": "Iniciar sitio", "type": "shell", "command": "npm run servidor", "problemMatcher": [], "group": { "kind": "build", "isDefault": true } }]
+}

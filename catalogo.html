@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta y pedidos | Brasa Dorada Express</title>
+  <meta name="description" content="Revisa 12 platos con precios, filtra por categoría, arma tu pedido con delivery por distrito y envíalo por WhatsApp.">
+  <link rel="canonical" href="https://TU-DOMINIO/catalogo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Carta y pedidos | Brasa Dorada Express">
+  <meta property="og:description" content="Revisa 12 platos con precios, filtra por categoría, arma tu pedido con delivery por distrito y envíalo por WhatsApp.">
+  <meta property="og:url" content="https://TU-DOMINIO/catalogo.html">
+  <meta property="og:image" content="https://TU-DOMINIO/img/hero-pollo.jpg">
+  <meta name="theme-color" content="#B3261E">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Oswald:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/pedido.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="border-b-4 border-maiz bg-white">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html">Brasa Dorada Express</a>
+      <button id="boton-menu" type="button" class="btn btn-secundario" aria-expanded="false" aria-controls="menu"><span aria-hidden="true">☰&#160;</span>Menú</button>
+      <nav aria-label="Principal" class="contents">
+        <ul id="menu">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav-link" href="catalogo.html" aria-current="page">Carta</a></li>
+          <li><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li><a class="nav-link" href="testimonios.html">Testimonios</a></li>
+          <li><a class="nav-link" href="faq.html">Preguntas</a></li>
+          <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+
+<div class="contenedor seccion">
+  <h1>Nuestra carta</h1>
+  <p class="mb-4">Agrega platos, elige tu distrito y envía el pedido por WhatsApp. Las fotos son ilustraciones de referencia.</p>
+  <noscript><p class="panel">Activa JavaScript para ver la carta y armar tu pedido.</p></noscript>
+  <p id="aviso" class="sr-only" role="status"></p>
+  <div class="con-pedido">
+    <section aria-labelledby="platos">
+      <h2 id="platos">Platos</h2>
+      <div id="filtros" class="mb-3 flex flex-wrap gap-2" role="group" aria-label="Filtrar por categoría"></div>
+      <p id="conteo" class="mb-3" role="status"></p>
+      <div id="rejilla" class="rejilla"></div>
+    </section>
+    <section id="pedido" class="panel mt-6 lg:mt-0" aria-labelledby="titulo-pedido">
+      <h2 id="titulo-pedido">Arma tu pedido</h2>
+      <p id="vacio">Tu pedido está vacío.</p>
+      <ul id="lineas"></ul>
+      <label for="distrito" class="mt-3 block font-semibold">Distrito de entrega</label>
+      <select id="distrito" class="campo"><option value="">Selecciona…</option></select>
+      <dl class="my-3 grid grid-cols-2 gap-1" aria-live="polite">
+        <dt>Subtotal</dt><dd id="subtotal" class="text-right">S/ 0.00</dd>
+        <dt>Delivery</dt><dd id="delivery" class="text-right">Elige distrito</dd>
+        <dt class="text-xl font-bold">Total</dt><dd id="total" class="text-right text-xl font-bold">S/ 0.00</dd>
+      </dl>
+      <h3>Mensaje que se enviará</h3>
+      <pre id="vista-mensaje" class="mensaje my-2"></pre>
+      <p class="flex flex-wrap gap-2">
+        <a id="enviar" class="btn btn-primario" href="https://wa.me/" target="_blank" rel="noopener" hidden>Enviar por WhatsApp</a>
+        <button id="vaciar" type="button" class="btn btn-secundario">Vaciar</button>
+      </p>
+    </section>
+  </div>
+</div>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-columnas">
+      <section aria-label="La marca">
+        <p class="font-bold">Brasa Dorada Express</p>
+        <p>«El sabor de la brasa, en tu mesa»</p>
+      </section>
+      <section aria-label="Locales y horario">
+        <p>Locales en Comas y Los Olivos, Lima</p>
+        <p>Todos los días, de 12:00 a 22:30</p>
+      </section>
+      <section aria-label="Enlaces">
+        <p><a href="contacto.html">Contacto</a> · <a href="galeria.html#creditos">Créditos de imágenes</a></p>
+        <p>Proyecto académico: empresa, precios y datos ficticios.</p>
+      </section>
+    </div>
+  </footer>
+</body>
+</html>

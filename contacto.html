@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto y reservas | Brasa Dorada Express</title>
+  <meta name="description" content="Haz una consulta, un reclamo o un pedido grande. Ubica nuestros locales de Comas y Los Olivos y escríbenos por WhatsApp.">
+  <link rel="canonical" href="https://TU-DOMINIO/contacto.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contacto y reservas | Brasa Dorada Express">
+  <meta property="og:description" content="Haz una consulta, un reclamo o un pedido grande. Ubica nuestros locales de Comas y Los Olivos y escríbenos por WhatsApp.">
+  <meta property="og:url" content="https://TU-DOMINIO/contacto.html">
+  <meta property="og:image" content="https://TU-DOMINIO/img/hero-pollo.jpg">
+  <meta name="theme-color" content="#B3261E">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Oswald:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/validacion.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="border-b-4 border-maiz bg-white">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html">Brasa Dorada Express</a>
+      <button id="boton-menu" type="button" class="btn btn-secundario" aria-expanded="false" aria-controls="menu"><span aria-hidden="true">☰&#160;</span>Menú</button>
+      <nav aria-label="Principal" class="contents">
+        <ul id="menu">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav-link" href="catalogo.html">Carta</a></li>
+          <li><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li><a class="nav-link" href="testimonios.html">Testimonios</a></li>
+          <li><a class="nav-link" href="faq.html">Preguntas</a></li>
+          <li><a class="nav-link" href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+
+<div class="contenedor seccion grid gap-8 lg:grid-cols-2">
+  <section aria-labelledby="t-contacto">
+    <h1 id="t-contacto">Contacto y reservas</h1>
+    <p class="mb-3">Todos los campos son obligatorios. Usa datos ficticios: el envío es simulado.</p>
+    <form id="form-contacto" class="panel grid gap-2" action="#" method="get">
+<div><label for="nombre" class="font-semibold">Nombre</label>
+<input type="text" id="nombre" name="nombre" class="campo" required aria-describedby="error-nombre" autocomplete="name" minlength="3" maxlength="60">
+<p class="error" id="error-nombre" aria-live="polite"></p></div>
+<div><label for="celular" class="font-semibold">Celular</label>
+<input type="tel" id="celular" name="celular" class="campo" required aria-describedby="error-celular" inputmode="numeric" pattern="9[0-9]{8}" maxlength="9" placeholder="9XXXXXXXX" autocomplete="tel">
+<p class="error" id="error-celular" aria-live="polite"></p></div>
+<div><label for="distrito" class="font-semibold">Distrito</label>
+<select id="distrito" name="distrito" class="campo" required aria-describedby="error-distrito"><option value="">Selecciona…</option><option>Comas</option><option>Los Olivos</option><option>Independencia</option><option>San Martín de Porres</option><option>Carabayllo</option><option>Puente Piedra</option></select>
+<p class="error" id="error-distrito" aria-live="polite"></p></div>
+<div><label for="tipo" class="font-semibold">Tipo de consulta</label>
+<select id="tipo" name="tipo" class="campo" required aria-describedby="error-tipo"><option value="">Selecciona…</option><option>Pedido grande</option><option>Reclamo</option><option>Sugerencia</option></select>
+<p class="error" id="error-tipo" aria-live="polite"></p></div>
+<div><label for="fecha" class="font-semibold">Fecha y hora deseada</label>
+<input type="datetime-local" id="fecha" name="fecha" class="campo" required aria-describedby="error-fecha">
+<p class="error" id="error-fecha" aria-live="polite"></p></div>
+<div><label for="mensaje" class="font-semibold">Mensaje</label>
+<textarea id="mensaje" name="mensaje" class="campo" required aria-describedby="error-mensaje" rows="4" minlength="10" maxlength="500"></textarea>
+<p class="error" id="error-mensaje" aria-live="polite"></p></div>
+      <button type="submit" class="btn btn-primario">Enviar consulta</button>
+      <p id="estado-formulario" role="status" class="font-semibold"></p>
+    </form>
+  </section>
+  <section aria-labelledby="t-mapa">
+    <h2 id="t-mapa">Cómo ubicarnos</h2>
+    <article class="panel mb-4"><h3>Local de Comas</h3><p>Zona de la avenida Túpac Amaru. Referencia ficticia: a media cuadra del parque principal del barrio.</p></article>
+    <article class="panel mb-4"><h3>Local de Los Olivos</h3><p>Zona de la avenida Carlos Izaguirre. Referencia ficticia: frente a una plazuela.</p></article>
+    <p class="mb-4"><a class="btn btn-secundario" href="https://wa.me/51945243627?text=Hola%2C%20Brasa%20Dorada%20Express.%20Tengo%20una%20consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a></p>
+    <h2>Conoce nuestros locales</h2>
+    <div class="grid grid-cols-2 gap-3">
+      <div class="marco marco-plato">
+  <picture>
+    <source type="image/webp" srcset="img/local-comas-400.webp 400w, img/local-comas.webp 800w" sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 92vw">
+    <img src="img/local-comas.jpg" alt="Ilustración de referencia de la fachada del local de Comas" width="800" height="600" loading="lazy">
+  </picture>
+</div>
+      <div class="marco marco-plato">
+  <picture>
+    <source type="image/webp" srcset="img/local-los-olivos-400.webp 400w, img/local-los-olivos.webp 800w" sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 92vw">
+    <img src="img/local-los-olivos.jpg" alt="Ilustración de referencia de la fachada del local de Los Olivos" width="800" height="600" loading="lazy">
+  </picture>
+</div>
+    </div>
+  </section>
+</div>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-columnas">
+      <section aria-label="La marca">
+        <p class="font-bold">Brasa Dorada Express</p>
+        <p>«El sabor de la brasa, en tu mesa»</p>
+      </section>
+      <section aria-label="Locales y horario">
+        <p>Locales en Comas y Los Olivos, Lima</p>
+        <p>Todos los días, de 12:00 a 22:30</p>
+      </section>
+      <section aria-label="Enlaces">
+        <p><a href="contacto.html">Contacto</a> · <a href="galeria.html#creditos">Créditos de imágenes</a></p>
+        <p>Proyecto académico: empresa, precios y datos ficticios.</p>
+      </section>
+    </div>
+  </footer>
+</body>
+</html>
